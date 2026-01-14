@@ -1,0 +1,47 @@
+# Nextflow
+
+.nextflow*
+
+work/
+
+.cache/
+ 
+# Results & logs
+
+results/
+
+*.log
+
+timeline.html
+
+report.html
+
+trace.txt
+ 
+# Large data
+
+data/
+
+*.fastq
+
+*.fastq.gz
+
+*.bam
+
+*.sam
+ 
+# R
+
+.Rhistory
+
+.RData
+ 
+# Conda
+
+.conda/
+
+conda/
+ 
+# OS
+
+.DS_Store
